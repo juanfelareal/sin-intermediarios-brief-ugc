@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brief UGC — Sin Intermediarios</title>
+
+    <meta property="og:title" content="Brief UGC — Sin Intermediarios x LA REAL">
+    <meta property="og:description" content="Guía de comunicación para creadores UGC de Sin Intermediarios.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="logo-la-real.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #F5F0EB;
+            --ink: #14201c;
+            --muted: #6b7280;
+            --line: rgba(13,27,42,0.1);
+            --green: #16a34a;
+            --navy: #0D1B2A;
+            --card: #ffffff;
+            --red: #dc2626;
+            --amber: #f59e0b;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg);
+            color: var(--ink);
+            -webkit-font-smoothing: antialiased;
+            line-height: 1.6;
+        }
+
+        .page { max-width: 860px; margin: 0 auto; padding: 64px 40px 80px; }
+
+        /* Header */
+        .doc-head { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-bottom: 28px; border-bottom: 1px solid var(--line); margin-bottom: 44px; }
+        .logos { display: flex; align-items: center; gap: 16px; }
+        .logos img.client { height: 26px; }
+        .logos span { color: #cbd5e1; font-weight: 300; font-size: 18px; }
+        .logos img.lareal { height: 26px; opacity: 0.9; filter: brightness(0); }
+        .doc-meta { font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); text-align: right; }
+
+        /* Title block */
+        .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 16px; }
+        h1 { font-size: 42px; font-weight: 900; letter-spacing: -1.8px; line-height: 1.08; margin-bottom: 18px; max-width: 720px; }
+        .lede { font-size: 18px; color: #374151; max-width: 660px; font-weight: 400; }
+
+        /* Sections */
+        section { margin-top: 52px; }
+        h2 { font-size: 13px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--navy); margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+        p { font-size: 16px; color: #374151; margin-bottom: 14px; }
+        p strong { color: var(--ink); font-weight: 700; }
+
+        /* Brand statement */
+        .brand-stmt { background: var(--navy); color: #fff; border-radius: 16px; padding: 32px 36px; margin-top: 6px; }
+        .brand-stmt p { color: #e5e7eb; margin: 0; font-size: 17px; line-height: 1.65; }
+        .brand-stmt strong { color: #fff; }
+        .brand-stmt .highlight { color: var(--green); font-weight: 800; }
+
+        /* Content types grid */
+        .content-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+        .content-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; }
+        .content-card.featured { border: 2px solid var(--green); }
+        .cc-tag { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--green); margin-bottom: 8px; }
+        .cc-title { font-size: 17px; font-weight: 800; color: var(--ink); margin-bottom: 8px; letter-spacing: -0.3px; }
+        .cc-desc { font-size: 14px; color: #4b5563; line-height: 1.5; margin: 0; }
+        .cc-example { font-size: 13px; color: var(--muted); margin-top: 10px; font-style: italic; border-top: 1px solid var(--line); padding-top: 10px; }
+
+        /* Do/Don't */
+        .do-dont { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .do-box, .dont-box { border-radius: 14px; padding: 24px 26px; }
+        .do-box { background: rgba(22,163,74,0.08); border: 1px solid rgba(22,163,74,0.2); }
+        .dont-box { background: rgba(220,38,38,0.06); border: 1px solid rgba(220,38,38,0.15); }
+        .box-head { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
+        .box-icon { width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px; }
+        .do-box .box-icon { background: var(--green); color: #fff; }
+        .dont-box .box-icon { background: var(--red); color: #fff; }
+        .box-title { font-size: 14px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+        .do-box .box-title { color: var(--green); }
+        .dont-box .box-title { color: var(--red); }
+        .box-list { list-style: none; display: grid; gap: 10px; }
+        .box-list li { font-size: 14.5px; color: #374151; display: flex; gap: 10px; align-items: baseline; line-height: 1.45; }
+        .box-list li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; transform: translateY(5px); }
+        .do-box .box-list li::before { background: var(--green); }
+        .dont-box .box-list li::before { background: var(--red); }
+
+        /* Tone cards */
+        .tone-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+        .tone-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+        .tone-word { font-size: 16px; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
+        .tone-desc { font-size: 13px; color: var(--muted); line-height: 1.45; }
+
+        /* Phrase examples */
+        .phrases { display: grid; gap: 10px; }
+        .phrase { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; display: flex; gap: 14px; align-items: center; }
+        .phrase-icon { font-size: 18px; flex-shrink: 0; }
+        .phrase-text { font-size: 15px; color: var(--ink); font-weight: 600; }
+        .phrase.bad { background: rgba(220,38,38,0.04); border-color: rgba(220,38,38,0.12); }
+        .phrase.bad .phrase-text { color: var(--red); text-decoration: line-through; font-weight: 500; }
+
+        /* Warning box */
+        .warning { background: rgba(245,158,11,0.1); border: 1px solid rgba(245,158,11,0.25); border-radius: 14px; padding: 22px 26px; margin-top: 6px; }
+        .warning-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+        .warning-icon { font-size: 20px; }
+        .warning-title { font-size: 14px; font-weight: 800; color: var(--amber); letter-spacing: 0.5px; text-transform: uppercase; }
+        .warning p { font-size: 14.5px; color: #78350f; margin: 0; line-height: 1.55; }
+        .warning code { background: rgba(245,158,11,0.15); padding: 2px 6px; border-radius: 4px; font-family: inherit; font-size: 13px; }
+
+        /* References */
+        .refs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+        .ref { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; text-align: center; text-decoration: none; transition: border-color 0.2s, transform 0.2s; }
+        .ref:hover { border-color: var(--green); transform: translateY(-2px); }
+        .ref-handle { font-size: 14px; font-weight: 700; color: var(--ink); }
+        .ref-type { font-size: 11px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+        /* Process */
+        .process { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; counter-reset: step; }
+        .step { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px 18px; position: relative; }
+        .step::before { counter-increment: step; content: counter(step); position: absolute; top: -10px; left: 18px; background: var(--green); color: #fff; font-size: 11px; font-weight: 800; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+        .step-title { font-size: 14px; font-weight: 800; color: var(--ink); margin-bottom: 6px; margin-top: 4px; }
+        .step-desc { font-size: 13px; color: var(--muted); line-height: 1.45; }
+
+        /* Products */
+        .products { display: flex; flex-wrap: wrap; gap: 10px; }
+        .product-tag { background: var(--card); border: 1px solid var(--line); border-radius: 50px; padding: 10px 18px; font-size: 14px; font-weight: 600; color: var(--ink); }
+
+        /* Deliverables */
+        .deliverables { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .deliv { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; }
+        .deliv-title { font-size: 15px; font-weight: 800; color: var(--ink); margin-bottom: 8px; }
+        .deliv-desc { font-size: 14px; color: #4b5563; line-height: 1.5; margin: 0; }
+        .deliv-note { font-size: 12px; color: var(--muted); margin-top: 10px; font-style: italic; }
+
+        /* Footer */
+        .foot { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+        .foot img { height: 16px; opacity: 0.7; vertical-align: middle; filter: brightness(0); }
+
+        /* Note */
+        .note { font-size: 14.5px; color: var(--muted); background: rgba(22,163,74,0.06); border-left: 3px solid var(--green); padding: 14px 18px; border-radius: 0 8px 8px 0; margin-top: 6px; }
+        .note strong { color: var(--green); }
+
+        /* Creators section - Premium */
+        .creators-section { background: var(--navy); margin-left: -40px; margin-right: -40px; padding: 52px 40px 56px; border-radius: 20px; margin-top: 52px; }
+        .creators-section h2 { color: #fff; border-bottom-color: rgba(255,255,255,0.12); }
+        .creators-section > p { color: #94a3b8; }
+
+        .creators-showcase { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 32px; }
+        .creator-showcase-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; overflow: hidden; transition: all 0.3s ease; }
+        .creator-showcase-card:hover { border-color: rgba(255,255,255,0.15); transform: translateY(-2px); }
+        .creator-header { padding: 24px 24px 20px; }
+        .creator-profile { display: flex; align-items: center; gap: 14px; text-decoration: none; margin-bottom: 12px; }
+        .creator-avatar { width: 48px; height: 48px; border-radius: 50%; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .creator-avatar svg { width: 28px; height: 28px; color: #64748b; }
+        .creator-meta { flex: 1; }
+        .creator-handle { font-size: 16px; font-weight: 700; color: #fff; letter-spacing: -0.3px; }
+        .creator-tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--green); margin-top: 4px; }
+        .creator-desc { font-size: 14px; color: #94a3b8; line-height: 1.5; margin: 0; }
+        .creator-embed { background: #fff; }
+        .creator-embed .instagram-media { margin: 0 !important; min-width: 100% !important; width: 100% !important; }
+
+        @media (max-width: 720px) {
+            .page { padding: 40px 22px 60px; }
+            .doc-head { flex-direction: column; align-items: flex-start; gap: 14px; }
+            .doc-meta { text-align: left; }
+            h1 { font-size: 30px; letter-spacing: -1px; }
+            .lede { font-size: 16px; }
+            .content-grid { grid-template-columns: 1fr; }
+            .do-dont { grid-template-columns: 1fr; }
+            .tone-cards { grid-template-columns: 1fr; }
+            .refs { grid-template-columns: 1fr 1fr; }
+            .process { grid-template-columns: 1fr 1fr; }
+            .deliverables { grid-template-columns: 1fr; }
+            .creators-section { margin-left: -22px; margin-right: -22px; padding: 40px 22px 44px; border-radius: 0; }
+            .creators-showcase { grid-template-columns: 1fr; gap: 20px; }
+        }
+
+        @media print {
+            body { background: #fff; }
+            .page { max-width: 100%; padding: 24px; }
+            section { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+
+        <header class="doc-head">
+            <div class="logos">
+                <img class="client" src="sin-intermediarios-logo.png" alt="Sin Intermediarios">
+                <span>&times;</span>
+                <img class="lareal" src="logo-la-real.png" alt="LA REAL">
+            </div>
+            <div class="doc-meta">Brief UGC<br>Julio 2026</div>
+        </header>
+
+        <div class="eyebrow">Guía para creadores</div>
+        <h1>Cómo crear contenido para Sin Intermediarios</h1>
+        <p class="lede">Este brief te da todo lo que necesitas para crear contenido que funcione. Léelo completo antes de grabar. Si algo no queda claro, pregunta antes de producir.</p>
+
+        <section>
+            <h2>La marca en 30 segundos</h2>
+            <div class="brand-stmt">
+                <p><strong>Sin Intermediarios</strong> es una marca de suplementos que <span class="highlight">vende el ingrediente, no el logo</span>. Tienen certificación Informed Choice (el estándar que usan atletas profesionales), precio real sin inflar, y un discurso que cuestiona abiertamente a la industria.</p>
+                <p style="margin-top: 14px;"><strong>Su mensaje central:</strong> "Llevas años pagando el logo. Nosotros te cobramos solo el ingrediente."</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>El contenido que buscamos</h2>
+            <p>El producto debe aparecer <strong>como parte natural de tu rutina</strong>, nunca como protagonista. Queremos que la gente vea tu video y piense "quiero ser así" o "si él pudo, yo también", no "me están vendiendo algo".</p>
+            <div class="content-grid">
+                <div class="content-card featured">
+                    <div class="cc-tag">Funciona muy bien</div>
+                    <div class="cc-title">Tu rutina real</div>
+                    <p class="cc-desc">Graba mientras entrenas de verdad. Sin guión, sin poses. El producto aparece porque es parte de tu día, no porque lo estás mostrando.</p>
+                    <p class="cc-example">"Entreno a las 5am, así se ve mi mañana" (el producto aparece natural en la cocina)</p>
+                </div>
+                <div class="content-card featured">
+                    <div class="cc-tag">Funciona muy bien</div>
+                    <div class="cc-title">Tu historia de consistencia</div>
+                    <p class="cc-desc">Habla de tu proceso, de lo que has logrado con disciplina. No motivación vacía, sino reconocimiento real de tu esfuerzo.</p>
+                    <p class="cc-example">"Llevo 8 meses sin fallar un solo día. Esto ya no es esfuerzo, es quien soy."</p>
+                </div>
+                <div class="content-card">
+                    <div class="cc-tag">Funciona</div>
+                    <div class="cc-title">Preguntas retadoras</div>
+                    <p class="cc-desc">Cuestionar el status quo de la industria. Por qué pagamos de más, por qué nos creemos el marketing.</p>
+                    <p class="cc-example">"¿Cuánto de lo que pagas por tu proteína es producto y cuánto es publicidad?"</p>
+                </div>
+                <div class="content-card">
+                    <div class="cc-tag">Funciona</div>
+                    <div class="cc-title">Determinación, no motivación</div>
+                    <p class="cc-desc">Nada de "tú puedes lograrlo". El tono es de quien ya decidió, ya está en el camino, ya lo está haciendo.</p>
+                    <p class="cc-example">"Dijeron que no podía. Los dejé callados."</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Esto es crítico</h2>
+            <div class="do-dont">
+                <div class="do-box">
+                    <div class="box-head">
+                        <div class="box-icon">✓</div>
+                        <div class="box-title">Hazlo así</div>
+                    </div>
+                    <ul class="box-list">
+                        <li>Graba crudo, real, imperfecto. Nada de edits cinematográficos.</li>
+                        <li>Habla como hablas normalmente. Espontáneo, sin guión.</li>
+                        <li>El producto aparece natural en tu espacio (cocina, gym bag, mesa).</li>
+                        <li>Muestra tu proceso real: el entrenamiento duro, la consistencia.</li>
+                        <li>Un solo mensaje por video. No metas 5 cosas.</li>
+                        <li>20-35 segundos es el sweet spot.</li>
+                    </ul>
+                </div>
+                <div class="dont-box">
+                    <div class="box-head">
+                        <div class="box-icon">✕</div>
+                        <div class="box-title">Nunca hagas esto</div>
+                    </div>
+                    <ul class="box-list">
+                        <li>"Miren lo que me llegó, la nueva proteína de Sin Intermediarios..."</li>
+                        <li>Sostener el producto a cámara como si fuera un comercial.</li>
+                        <li>Leer guión o sonar ensayado.</li>
+                        <li>Frases tipo coach: "¡Tú puedes!", "Sigue tus sueños".</li>
+                        <li>Decir "el mejor", "increíble" sin un dato que lo respalde.</li>
+                        <li>Comparar agresivamente con otras marcas.</li>
+                        <li>Mencionar descuentos o promociones de precio.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>El tono de voz</h2>
+            <p>La marca es directa, determinada y honesta. No pide permiso ni se disculpa. Sabe lo que es y lo dice.</p>
+            <div class="tone-cards">
+                <div class="tone-card">
+                    <div class="tone-word">Directa</div>
+                    <div class="tone-desc">Al grano, sin rodeos. "Informed Choice. 100 porciones. $X." No un párrafo justificando.</div>
+                </div>
+                <div class="tone-card">
+                    <div class="tone-word">Retadora</div>
+                    <div class="tone-desc">Cuestiona el status quo. "¿Por qué pagas el doble por lo mismo?"</div>
+                </div>
+                <div class="tone-card">
+                    <div class="tone-word">Con prueba</div>
+                    <div class="tone-desc">Cada claim tiene un dato detrás. Certificaciones, números, resultados verificables.</div>
+                </div>
+            </div>
+
+            <p style="margin-top: 24px; margin-bottom: 12px;"><strong>Frases que puedes usar:</strong></p>
+            <div class="phrases">
+                <div class="phrase"><span class="phrase-icon">✓</span><span class="phrase-text">"Tu mejor versión" / "Sin excusas, sin peros"</span></div>
+                <div class="phrase"><span class="phrase-icon">✓</span><span class="phrase-text">"Esto ya no es esfuerzo, es quien soy"</span></div>
+                <div class="phrase"><span class="phrase-icon">✓</span><span class="phrase-text">"Informed Choice. El estándar que los atletas no pueden saltarse."</span></div>
+                <div class="phrase"><span class="phrase-icon">✓</span><span class="phrase-text">"El intermediario no hace el producto mejor. Solo lo hace más caro."</span></div>
+            </div>
+
+            <p style="margin-top: 20px; margin-bottom: 12px;"><strong>Frases prohibidas:</strong></p>
+            <div class="phrases">
+                <div class="phrase bad"><span class="phrase-icon">✕</span><span class="phrase-text">"¡Tú puedes lograrlo!" / "Sigue tus sueños"</span></div>
+                <div class="phrase bad"><span class="phrase-icon">✕</span><span class="phrase-text">"El mejor sabor del mercado" (sin dato)</span></div>
+                <div class="phrase bad"><span class="phrase-icon">✕</span><span class="phrase-text">"Increíble" / "Espectacular" / "Único"</span></div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Restricción legal (INVIMA)</h2>
+            <div class="warning">
+                <div class="warning-head">
+                    <span class="warning-icon">⚠️</span>
+                    <span class="warning-title">Lee esto con atención</span>
+                </div>
+                <p>Cuando el producto de Sin Intermediarios <strong>aparece en pantalla</strong>, NO puedes mencionar beneficios de salud específicos.</p>
+                <p style="margin-top: 12px;"><code>❌ "La proteína de Sin Intermediarios te ayuda a ganar músculo"</code></p>
+                <p style="margin-top: 8px;"><code>✓ "La proteína te ayuda al aumento de masa muscular" (sin mencionar la marca)</code></p>
+                <p style="margin-top: 12px;">Si quieres hablar de beneficios, hazlo <strong>sin mostrar el producto en ese momento</strong>, o habla del ingrediente genérico, no de la marca.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Productos que vas a recibir</h2>
+            <p>Te vamos a enviar uno o varios de estos productos. Úsalos de forma natural en tu contenido.</p>
+            <div class="products">
+                <span class="product-tag">Proteína Whey</span>
+                <span class="product-tag">Proteína ISO</span>
+                <span class="product-tag">Creatina</span>
+                <span class="product-tag">Pre-entreno</span>
+                <span class="product-tag">Colágeno hidrolizado</span>
+                <span class="product-tag">Citrato de magnesio</span>
+            </div>
+            <p class="note" style="margin-top: 16px;"><strong>Dato clave:</strong> Todos tienen certificación Informed Choice — el estándar que usan atletas profesionales para verificar pureza y calidad. No todos los competidores la tienen.</p>
+        </section>
+
+        <section>
+            <h2>Referencias de estilo</h2>
+            <p>Estos perfiles tienen el tipo de contenido y energía que buscamos. No copies, inspírate.</p>
+            <div class="refs">
+                <a class="ref" href="https://instagram.com/mariapaulatobon" target="_blank">
+                    <div class="ref-handle">@mariapaulatobon</div>
+                    <div class="ref-type">Instagram</div>
+                </a>
+                <a class="ref" href="https://instagram.com/cmanriquet" target="_blank">
+                    <div class="ref-handle">@cmanriquet</div>
+                    <div class="ref-type">Instagram</div>
+                </a>
+                <a class="ref" href="https://instagram.com/cbum" target="_blank">
+                    <div class="ref-handle">@cbum</div>
+                    <div class="ref-type">Instagram</div>
+                </a>
+                <a class="ref" href="https://instagram.com/p/DaiWUstB09c/" target="_blank">
+                    <div class="ref-handle">Post ejemplo</div>
+                    <div class="ref-type">Referencia</div>
+                </a>
+            </div>
+        </section>
+
+        <section class="creators-section">
+            <h2>Perfiles que encajan</h2>
+            <p>Creadores que creemos funcionarían muy bien con la marca. Cada uno aporta un ángulo diferente.</p>
+
+            <div class="creators-showcase">
+                <!-- Natalia Munera -->
+                <div class="creator-showcase-card">
+                    <div class="creator-header">
+                        <a href="https://instagram.com/nataliamuneraj" target="_blank" class="creator-profile">
+                            <div class="creator-avatar">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+                            </div>
+                            <div class="creator-meta">
+                                <div class="creator-handle">@nataliamuneraj</div>
+                                <div class="creator-tag">Transformación</div>
+                            </div>
+                        </a>
+                        <p class="creator-desc">Proceso real de recuperar su estado físico. Documenta su camino con honestidad.</p>
+                    </div>
+                    <div class="creator-embed">
+                        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DF_viE0gBOY/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+
+                <!-- Camila Quintero -->
+                <div class="creator-showcase-card">
+                    <div class="creator-header">
+                        <a href="https://instagram.com/camilaquintero8" target="_blank" class="creator-profile">
+                            <div class="creator-avatar">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+                            </div>
+                            <div class="creator-meta">
+                                <div class="creator-handle">@camilaquintero8</div>
+                                <div class="creator-tag">Aesthetic</div>
+                            </div>
+                        </a>
+                        <p class="creator-desc">Pilates, barre, movimiento. Contenido visualmente limpio y aspiracional.</p>
+                    </div>
+                    <div class="creator-embed">
+                        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DZKypp_NnKg/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+
+                <!-- Mariana Lopez -->
+                <div class="creator-showcase-card">
+                    <div class="creator-header">
+                        <a href="https://instagram.com/marianalopezhe" target="_blank" class="creator-profile">
+                            <div class="creator-avatar">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+                            </div>
+                            <div class="creator-meta">
+                                <div class="creator-handle">@marianalopezhe</div>
+                                <div class="creator-tag">Mentalidad</div>
+                            </div>
+                        </a>
+                        <p class="creator-desc">Disciplina y mentalidad. Habla de sus cambios físicos desde lo mental.</p>
+                    </div>
+                    <div class="creator-embed">
+                        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DZs5oqAN4vL/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+
+                <!-- Laura Grisales -->
+                <div class="creator-showcase-card">
+                    <div class="creator-header">
+                        <a href="https://instagram.com/lauragrisales01" target="_blank" class="creator-profile">
+                            <div class="creator-avatar">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+                            </div>
+                            <div class="creator-meta">
+                                <div class="creator-handle">@lauragrisales01</div>
+                                <div class="creator-tag">Fitness</div>
+                            </div>
+                        </a>
+                        <p class="creator-desc">Gym constante, resultados visibles. Contenido fitness de alto volumen.</p>
+                    </div>
+                    <div class="creator-embed">
+                        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DZKdA8mx7ph/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+
+                <!-- David Ruiz -->
+                <div class="creator-showcase-card">
+                    <div class="creator-header">
+                        <a href="https://instagram.com/davidle_ruiz" target="_blank" class="creator-profile">
+                            <div class="creator-avatar">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+                            </div>
+                            <div class="creator-meta">
+                                <div class="creator-handle">@davidle_ruiz</div>
+                                <div class="creator-tag">Young talent</div>
+                            </div>
+                        </a>
+                        <p class="creator-desc">Perfil joven con excelente manejo de video. Deportista activo, imagen fresca.</p>
+                    </div>
+                    <div class="creator-embed">
+                        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DZV6CRfBPWG/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+
+                <!-- Vida Mulata -->
+                <div class="creator-showcase-card">
+                    <div class="creator-header">
+                        <a href="https://instagram.com/vida.mulata" target="_blank" class="creator-profile">
+                            <div class="creator-avatar">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+                            </div>
+                            <div class="creator-meta">
+                                <div class="creator-handle">@vida.mulata</div>
+                                <div class="creator-tag">Aventura</div>
+                            </div>
+                        </a>
+                        <p class="creator-desc">Aventurero, ultra deportista. Storytelling cinematográfico y energía outdoor.</p>
+                    </div>
+                    <div class="creator-embed">
+                        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DYvrZIxNMAt/" data-instgrm-version="14"></blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Qué nos entregas</h2>
+            <div class="deliverables">
+                <div class="deliv">
+                    <div class="deliv-title">Video editado</div>
+                    <p class="deliv-desc">Listo para publicar. 20-35 segundos. Formato vertical (9:16). Sin marcas de agua, sin logos de apps de edición, sin subtítulos.</p>
+                    <p class="deliv-note">Edición mínima: cortes limpios, texto si suma. Si usas música, que no tape tu voz. Nada sobreproducido.</p>
+                </div>
+                <div class="deliv">
+                    <div class="deliv-title">Contenido crudo</div>
+                    <p class="deliv-desc">TODAS las tomas que grabaste, sin editar. Esto es igual de importante que el video final.</p>
+                    <p class="deliv-note">Con este material nosotros podemos crear muchos más videos y variaciones.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>El proceso</h2>
+            <div class="process">
+                <div class="step">
+                    <div class="step-title">Recibes producto</div>
+                    <p class="step-desc">Te llega directo de Sin Intermediarios a tu dirección.</p>
+                </div>
+                <div class="step">
+                    <div class="step-title">Grabas</div>
+                    <p class="step-desc">Siguiendo este brief. Si tienes dudas, pregunta antes.</p>
+                </div>
+                <div class="step">
+                    <div class="step-title">Entregas</div>
+                    <p class="step-desc">Video editado + todo el contenido crudo por el canal que te indiquemos.</p>
+                </div>
+                <div class="step">
+                    <div class="step-title">Feedback</div>
+                    <p class="step-desc">Aprobación en 48h. Si hay ajustes, te lo decimos claro.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="foot">
+            <span>Preparado por <img src="logo-la-real.png" alt="LA REAL"> LA REAL — Agencia de Ecommerce</span>
+            <span>juanfe@larealmarketing.com</span>
+        </div>
+
+    </div>
+
+    <script async src="//www.instagram.com/embed.js"></script>
+</body>
+</html>
